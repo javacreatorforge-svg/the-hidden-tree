@@ -1,0 +1,7 @@
+{
+  "chase_theme": {
+    "category": "hostile",
+    "subtitle": "subtitle.the_hidden_tree.chase_theme",
+    "sounds": [{"name": "the_hidden_tree:chase_theme", "stream": true}]
+  }
+}
